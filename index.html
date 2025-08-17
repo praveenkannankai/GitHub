@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="[Your Name]'s professional portfolio website showcasing experience, projects, and skills.">
+    <meta name="keywords" content="[Your Name], Portfolio, Web Developer, Software Engineer, HTML, CSS, JavaScript">
+    <meta name="author" content="[Your Name]">
+    <title>[Your Name] - Professional Portfolio</title>
+    <link rel="preload" href="style.css" as="style">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <nav>
+            <div class="logo">[Your Name]</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Personal Introduction Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <img src="https://via.placeholder.com/150" alt="[Your Name] Professional Photo" class="profile-photo">
+                <h1>Hi, I'm [Your Name]</h1>
+                <p class="headline">Software Engineer | Web Developer | Innovator</p>
+                <p>A passionate and results-driven software engineer with expertise in building scalable web applications. I love creating impactful digital experiences.</p>
+                <a href="[path_to_your_resume.pdf]" download class="btn">Download Resume</a>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section">
+            <h2>Work Experience</h2>
+            <div class="timeline">
+                <!-- Experience Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Job Title 1</h3>
+                        <p class="company">Company Name 1 | Dates</p>
+                        <ul>
+                            <li>Responsibility/Achievement 1</li>
+                            <li>Responsibility/Achievement 2</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Experience Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Job Title 2</h3>
+                        <p class="company">Company Name 2 | Dates</p>
+                        <ul>
+                            <li>Responsibility/Achievement A</li>
+                            <li>Responsibility/Achievement B</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <h2>My Projects</h2>
+            <div class="filter-buttons">
+                <button class="btn filter-btn active" data-filter="all">All</button>
+                <button class="btn filter-btn" data-filter="web">Web Development</button>
+                <button class="btn filter-btn" data-filter="mobile">Mobile Apps</button>
+                <button class="btn filter-btn" data-filter="design">UI/UX Design</button>
+            </div>
+            <div class="projects-grid">
+                <!-- Project Item 1 -->
+                <div class="project-card" data-category="web">
+                    <img src="https://via.placeholder.com/300x200" alt="Project 1 Thumbnail">
+                    <h3>Project Title 1</h3>
+                    <p>A brief description of Project 1, highlighting its purpose and impact.</p>
+                    <p class="technologies">Technologies: HTML, CSS, JavaScript</p>
+                    <div class="project-links">
+                        <a href="#" target="_blank" class="btn">Live Demo</a>
+                        <a href="#" target="_blank" class="btn">GitHub Repo</a>
+                    </div>
+                </div>
+                <!-- Project Item 2 -->
+                <div class="project-card" data-category="mobile">
+                    <img src="https://via.placeholder.com/300x200" alt="Project 2 Thumbnail">
+                    <h3>Project Title 2</h3>
+                    <p>A brief description of Project 2, highlighting its purpose and impact.</p>
+                    <p class="technologies">Technologies: React, Node.js, MongoDB</p>
+                    <div class="project-links">
+                        <a href="#" target="_blank" class="btn">Live Demo</a>
+                        <a href="#" target="_blank" class="btn">GitHub Repo</a>
+                    </div>
+                </div>
+                <!-- Add more project items as needed, with appropriate data-category -->
+                <div class="project-card" data-category="design">
+                    <img src="https://via.placeholder.com/300x200" alt="Project 3 Thumbnail">
+                    <h3>Project Title 3</h3>
+                    <p>A brief description of Project 3, highlighting its purpose and impact.</p>
+                    <p class="technologies">Technologies: Figma, Adobe XD</p>
+                    <div class="project-links">
+                        <a href="#" target="_blank" class="btn">View Case Study</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>Degree/Certification Name</h3>
+                <p class="institution">Institution Name | Dates</p>
+                <p>Relevant coursework, honors, or key achievements.</p>
+            </div>
+            <div class="education-item">
+                <h3>Another Degree/Certification</h3>
+                <p class="institution">Another Institution | Dates</p>
+                <p>Relevant coursework, honors, or key achievements.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2>Get In Touch</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 [Your Name]. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
